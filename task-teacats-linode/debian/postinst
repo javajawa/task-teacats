@@ -51,18 +51,15 @@ config_network()
 	TMP=$(mktemp)
 	exec 9>"$TMP"
 
-	# Get the name of the interface we want
-	db_get task-teacats/interface
-	INTERFACE=$RET
-
 	# Write the header
 	echo "# Auto-configured Network interface" >&9
 	echo "# vim: nospell" >&9
 	echo "[Match]" >&9
-	echo "Name=$INTERFACE" >&9
+	echo "Type=ether"
+	echo "Name=en*" >&9
 	echo >&9
 	echo "[Network]" >&9
-	echo "Description=$INTERFACE Interface" >&9
+	echo "Description=Linode ethernet Interface" >&9
 	echo "Domains=tea-cats.co.uk" >&9
 	echo "DHCP=ipv6" >&9
 
@@ -125,14 +122,21 @@ config_network()
 
 	exec 9>&-
 
-	TARGET=/etc/systemd/network/${INTERFACE}.network
+	TARGET=/etc/systemd/network/ether.network
 
 	if test ! -e "$TARGET" || ! diff -q "$TARGET" "$TMP" >/dev/null
 	then
 		echo "Installing new interface file"
-		test -e "$TARGET" && mv "$TARGET" "/etc/network/$INTERFACE.$(date +%s).bak"
+		test -e "$TARGET" && mv "$TARGET" "/etc/network/ether.$(date +%s).bak"
 		mv "$TMP" "$TARGET"
 		chmod 644 "$TARGET"
+	fi
+
+	# Delete any lingering existing interface
+	db_get task-teacats/interface
+	if test -e "/etc/systemd/network/$RET.network"
+	then
+	  rm "/etc/systemd/network/$RET.network"
 	fi
 
 	rm -f "$TMP"
@@ -146,8 +150,6 @@ update_config()
 	TARGET=$2
 
 	HOSTNAME=$(hostname)
-	db_get task-teacats/interface
-	INTERFACE="$RET"
 	db_get task-teacats/address-ipv4
 	PUBLIC_IPV4="$RET"
 	db_get task-teacats/address-ipv6
@@ -157,7 +159,6 @@ update_config()
 
 	sed "$1" >"$TMP" \
 	  -e "s/~~hostname~~/$HOSTNAME/" \
-	  -e "s/~~interface~~/$INTERFACE/" \
 	  -e "s/~~ipv4_public~~/$PUBLIC_IPV4/" \
 	  -e "s/~~ipv6_public~~/$PUBLIC_IPV6/" \
 	  -e "s/~~ipv4_local~~/$LOCAL_IPV4/"
