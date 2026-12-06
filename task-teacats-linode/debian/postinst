@@ -52,16 +52,21 @@ config_network()
 	exec 9>"$TMP"
 
 	# Write the header
-	echo "# Auto-configured Network interface" >&9
-	echo "# vim: nospell" >&9
-	echo "[Match]" >&9
-	echo "Type=ether"
-	echo "Name=en*" >&9
-	echo >&9
-	echo "[Network]" >&9
-	echo "Description=Linode ethernet Interface" >&9
-	echo "Domains=tea-cats.co.uk" >&9
-	echo "DHCP=ipv6" >&9
+	printf >&9 "# Auto-configured Network interface\n"
+	printf >&9 "# vim: nospell\n"
+	printf >&9 "[Match]\n"
+	printf >&9 "Type=ether\n"
+	printf >&9 "Name=en*\n"
+
+	printf >&9 "\n"
+	printf >&9 "[Network]\n"
+	printf >&9 "Description=Linode ethernet Interface\n"
+	printf >&9 "Domains=tea-cats.co.uk\n"
+	printf >&9 "DHCP=ipv6\n"
+
+	printf >&9 "\n"
+	printf >&9 "[Link]\n"
+	printf >&9 "MTUBytes=1500\n"
 
 	# Write the IPv6 section, if set
 	db_get task-teacats/address-ipv6
@@ -71,19 +76,19 @@ config_network()
 		ADDR=$RET
 		db_get task-teacats/netmask-ipv6
 
-		echo >&9
-		echo "[Address]" >&9
-		echo "Address=$ADDR/${RET:-128}" >&9
+		printf >&9 "\n"
+		printf >&9 "[Address]\n"
+		printf >&9 "Address=%s/%s\n" "$ADDR" "${RET:-128}"
 	fi
 
 	db_get task-teacats/gateway-ipv6
 	if [ -n "$RET" ]
 	then
-		echo >&9
-		echo "[Route]" >&9
-		echo "Gateway=$RET" >&9
-		echo "Scope=global" >&9
-		echo "Destination=::0/0" >&9
+		printf >&9 "\n"
+		printf >&9 "[Route]\n"
+		printf >&9 "Gateway=%s\n" "$RET"
+		printf >&9 "Scope=global\n"
+		printf >&9 "Destination=::0/0\n"
 	fi
 
 	# Write the IPv4 section, if set
@@ -94,19 +99,19 @@ config_network()
 		ADDR=$RET
 		db_get task-teacats/netmask-ipv4
 
-		echo >&9
-		echo "[Address]" >&9
-		echo "Address=$ADDR/${RET:-32}" >&9
+		printf >&9 "\n"
+		printf >&9 "[Address]\n"
+		printf >&9 "Address=%s/%s\n" "$ADDR" "${RET:-32}"
 	fi
 
 	db_get task-teacats/gateway-ipv4
 	if [ -n "$RET" ]
 	then
-		echo >&9
-		echo "[Route]" >&9
-		echo "Gateway=$RET" >&9
-		echo "Scope=global" >&9
-		echo "Destination=0.0.0.0/0" >&9
+		printf >&9 "\n"
+		printf >&9 "[Route]\n"
+		printf >&9 "Gateway=%s\n" "$RET"
+		printf >&9 "Scope=global\n"
+		printf >&9 "Destination=0.0.0.0/0\n"
 	fi
 
 	db_get task-teacats/address-local
@@ -115,9 +120,9 @@ config_network()
 		ADDR=$RET
 		db_get task-teacats/netmask-local
 
-		echo >&9
-		echo "[Address]" >&9
-		echo "Address=$ADDR/${RET:-32}" >&9
+		printf >&9 "\n"
+		printf >&9 "[Address]\n"
+		printf >&9 "Address=%s/%s\n" "$ADDR" "${RET:-32}"
 	fi
 
 	exec 9>&-
