@@ -1,0 +1,8 @@
+./root/.zshrc
+./root/.vimrc
+./root/.vim
+./root/.vim/syntax
+./root/.vim/syntax/iptables.vim
+./root/.config
+./root/.config/htop
+./root/.config/htop/htoprc
