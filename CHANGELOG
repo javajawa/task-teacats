@@ -1,3 +1,9 @@
+task-teacats (3.0.2-1)
+
+  * Updated logcheck rules for the end of 2026.
+
+ -- Benedict Harcourt <ben@tea-cats.co.uk>  Sun, 06 Dec 2026 08:45:00 +0000
+
 task-teacats (3.0.1-1)
 
   * Change Linode ethernet config to match any ether device.

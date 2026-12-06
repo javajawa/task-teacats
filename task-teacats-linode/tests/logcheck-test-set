@@ -352,6 +352,8 @@ Sep 24 06:56:09 ibis.tea-cats.co.uk named[391]: 24-Sep-2022 06:56:09.454 xfer-ou
 Sep 24 06:56:09 ibis.tea-cats.co.uk named[391]: 24-Sep-2022 06:56:09.453 xfer-out: info: client @0x7f2d8075ff40 192.184.93.99#57291 (tea-cats.co.uk): view public: transfer of 'tea-cats.co.uk/IN': AXFR started (serial 2022031532)
 Sep 24 04:11:51 ibis.tea-cats.co.uk named[391]: 24-Sep-2022 04:11:51.753 xfer-out: info: client @0x7f2d8082ddf0 116.203.6.3#45087 (tea-cats.co.uk): view public: transfer of 'tea-cats.co.uk/IN': AXFR ended
 Sep 24 04:11:51 ibis.tea-cats.co.uk named[391]: 24-Sep-2022 04:11:51.751 xfer-out: info: client @0x7f2d8082ddf0 116.203.6.3#45087 (tea-cats.co.uk): view public: transfer of 'tea-cats.co.uk/IN': AXFR started (serial 2022031532)
+2026-12-02T20:53:47.286588+00:00 ibis.tea-cats.co.uk named[3965009]: 02-Dec-2026 20:53:47.285 default: info: socket 0x7fc2785aa000: Accepting TCP connection failed: socket is not connected
+2026-12-03T20:46:38.324689+00:00 ibis.tea-cats.co.uk named[3965009]: 03-Dec-2026 20:46:38.323 default: info: socket 0x7fc2785aa000: Accepting TCP connection failed: socket is not connected
 2023-08-07T19:01:24.312871+00:00 ibis.tea-cats.co.uk named[10725]: 07-Aug-2023 19:01:24.308 dnssec: info: managed-keys-zone/internal: Key 20326 for zone . is now trusted (acceptance timer complete)
 2023-08-22T18:24:05.376340+00:00 ibis.tea-cats.co.uk named[10725]: 22-Aug-2023 18:24:05.373 dnssec: info: managed-keys-zone/internal: Key 20326 for zone . is now trusted (acceptance timer complete)
 2023-08-22T19:01:24.380483+00:00 ibis.tea-cats.co.uk named[10725]: 22-Aug-2023 19:01:24.376 dnssec: info: managed-keys-zone/internal: Key 20326 for zone . is now trusted (acceptance timer complete)
@@ -669,6 +671,8 @@ Feb 10 16:54:59 kestrel.tea-cats.co.uk postfix/smtpd[5114]: improper command pip
 Oct 17 06:46:23 kestrel.tea-cats.co.uk postfix/smtpd[102242]: warning: TLS library problem: error:0A0000C1:SSL routines::no shared cipher:../ssl/statem/statem_srvr.c:2220:
 Oct 17 06:46:23 kestrel.tea-cats.co.uk postfix/smtpd[102242]: warning: TLS library problem: error:0A0000C1:SSL routines::no shared cipher:../ssl/statem/statem_srvr.c:2220:
 Oct 17 06:46:19 kestrel.tea-cats.co.uk postfix/smtpd[102242]: warning: TLS library problem: error:0A00018C:SSL routines::version too low:../ssl/statem/statem_srvr.c:1657:
+Dec 05 11:55:30 kestrel.tea-cats.co.uk postfix/smtpd[3544381]: NOQUEUE: lost connection after DATA from unknown[43.246.201.38]
+Dec 05 13:02:22 kestrel.tea-cats.co.uk postfix/smtpd[3549581]: NOQUEUE: lost connection after DATA from unknown[170.245.29.122]
 2025-11-01T00:00:00.000000+00:00 kestrel.tea-cats.co.uk postfix/smtpd[12345]: NOQUEUE: lost connection after CONNECT from 100.149.216.162.bc.googleusercontent.com[162.216.149.100]
 2025-11-01T00:00:00.000000+00:00 kestrel.tea-cats.co.uk postfix/smtpd[12345]: NOQUEUE: lost connection after CONNECT from 108.211.203.35.bc.googleusercontent.com[35.203.211.108]
 2025-11-01T00:00:00.000000+00:00 kestrel.tea-cats.co.uk postfix/smtpd[12345]: NOQUEUE: lost connection after CONNECT from unknown[78.153.140.207]
@@ -839,79 +843,78 @@ Oct 30 17:00:05 clive.tea-cats.co.uk prometheus[238]: ts=2024-10-30T17:00:05.259
 2025-11-01T00:00:00.000000+00:00 clive.tea-cats.co.uk prometheus[12345]: ts=2025-09-21T23:00:05.077Z caller=compact.go:519 level=info component=tsdb msg="write block" mint=1758484800166 maxt=1758492000000 ulid=01K5Q82Z81ESW3EFJHXV4Z67SD duration=1.107952921s
 Oct 15 00:00:26 clive.tea-cats.co.uk rsyslogd[248]: [origin software="rsyslogd" swVersion="8.2302.0" x-pid="248" x-info="https://www.rsyslog.com"] rsyslogd was HUPed
 2024-10-15T00:00:26.085873+00:00 clive.tea-cats.co.uk rsyslogd: [origin software="rsyslogd" swVersion="8.2302.0" x-pid="248" x-info="https://www.rsyslog.com"] rsyslogd was HUPed
-Oct 13 16:24:00 griffin.tea-cats.co.uk snerge-bot[1694181]: [snerge.bot:INFO] Command !snerge from joallthedogs
-Oct 13 16:24:00 griffin.tea-cats.co.uk snerge-bot[1694181]: [snerge.bot:INFO] Command !snerge from joallthedogs
-Oct 13 16:24:00 griffin.tea-cats.co.uk snerge-bot[1694181]: [snerge.bot:INFO] Command !snerge from joallthedogs
-Mar 16 20:32:26 griffin.tea-cats.co.uk snerge-bot[30332]: [snerge.bot:INFO] Manual Snerge by exachixkitsune
-Jun  3 21:41:16 griffin.tea-cats.co.uk snerge-bot[2299098]: [snerge.bot:INFO] Manual Snerge by sharkfists
-Mar 16 19:57:07 griffin.tea-cats.co.uk snerge-bot[30332]: [snerge.bot:INFO] Sending quote =E2=80=A6 all of help! Jo. The doofus!
-Mar 16 20:56:34 griffin.tea-cats.co.uk snerge-bot[30332]: [snerge.bot:INFO] Sending quote Aah! I will go, get stabbed!
-Mar 16 19:31:36 griffin.tea-cats.co.uk snerge-bot[30332]: [snerge.bot:INFO] Sending quote How did it=E2=80=A6 we'll just be. God, we need all that we need to count to hear it.
-Mar 17 03:48:34 griffin.tea-cats.co.uk snerge-bot[30332]: [snerge.bot:INFO] Sending quote I get out in someone else's pie.
-Mar 16 21:23:44 griffin.tea-cats.co.uk snerge-bot[30332]: [snerge.bot:INFO] Sending quote I just buy friendship does not lie.
-Mar 16 21:39:13 griffin.tea-cats.co.uk snerge-bot[30332]: [snerge.bot:INFO] Sending quote I look at the bad!=E2=80=A6 we have a pretty powerful quote? Because our happy. Duty
-Mar 16 23:53:27 griffin.tea-cats.co.uk snerge-bot[30332]: [snerge.bot:INFO] Sending quote I'm going to, they think the feelings with technology!
-Mar 17 03:48:22 griffin.tea-cats.co.uk snerge-bot[30332]: [snerge.bot:INFO] Sending quote I? When I didn't know how handsome I don't die!
-Mar 16 23:56:06 griffin.tea-cats.co.uk snerge-bot[30332]: [snerge.bot:INFO] Sending quote It's fine. The circle of our coffee.
-Mar 16 19:44:30 griffin.tea-cats.co.uk snerge-bot[30332]: [snerge.bot:INFO] Sending quote Look, you think I'm being 1337! Let's take the kids and eat some worms.
-Mar 16 21:08:28 griffin.tea-cats.co.uk snerge-bot[30332]: [snerge.bot:INFO] Sending quote Note to shulker boxes. Jo caused? I know just giving! Ah, honestly.
-Mar 17 03:48:13 griffin.tea-cats.co.uk snerge-bot[30332]: [snerge.bot:INFO] Sending quote Okay. James on you shake!
-Mar 16 19:59:15 griffin.tea-cats.co.uk snerge-bot[30332]: [snerge.bot:INFO] Sending quote Release the best. I do love james' face
-Mar 16 23:53:38 griffin.tea-cats.co.uk snerge-bot[30332]: [snerge.bot:INFO] Sending quote Siiigh=E2=80=A6 thingamabob. I'm hilarious. Well the darkness and I laugh at us.
-Mar 16 21:16:16 griffin.tea-cats.co.uk snerge-bot[30332]: [snerge.bot:INFO] Sending quote Uh oh, a lot of doggos in this hair come from turner.
-Mar 16 21:05:50 griffin.tea-cats.co.uk snerge-bot[30332]: [snerge.bot:INFO] Sending quote Uh, friendship! Dix, and I hope you're ready to be on fire.
-Mar 16 19:22:11 griffin.tea-cats.co.uk snerge-bot[30332]: [snerge.bot:INFO] Sending quote We might have always trust me
-Mar 16 19:47:33 griffin.tea-cats.co.uk snerge-bot[30332]: [snerge.bot:INFO] Sending quote Your booty! Dpsing the? Am all of my thought, or die?
-Oct 14 07:05:01 griffin.tea-cats.co.uk snerge-bot[1694181]: [snerge.oauth:INFO] Redirect created, nonce: 0x163d3500265426566d1359d
-Oct 14 07:05:01 griffin.tea-cats.co.uk snerge-bot[1694181]: [snerge.oauth:INFO] Redirect created, nonce: 0x163d3500265426566d1359d
-Jul 22 06:46:05 griffin.tea-cats.co.uk snerge-bot[4776]: [snerge.oauth:INFO] Redirect created, nonce: 0x351e69b45ebda4fc290a6b1e
-Jul 18 04:03:36 griffin.tea-cats.co.uk snerge-bot[4776]: [snerge.oauth:INFO] Redirect created, nonce: 0x3d3ccb8fbfd7bb568de918e4
-Jul  9 04:55:48 griffin.tea-cats.co.uk snerge-bot[4776]: [snerge.oauth:INFO] Redirect created, nonce: 0x7bd2eaacfa9e8501b9f846a6
-Jul  5 03:50:18 griffin.tea-cats.co.uk snerge-bot[4776]: [snerge.oauth:INFO] Redirect created, nonce: 0xfb5ad623d3c7016b7ed1f5ae
-Jul  3 17:35:28 griffin.tea-cats.co.uk snerge-bot[4776]: [snerge.server:INFO] 127.0.0.1 [03/Jul/2022:17:35:28 +0000] "GET /wp-login.php HTTP/1.1" 404 178 "http://snerge.tea-cats.co.uk/wp-login.php" "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:96.0) Gecko/20100101 Firefox/96"
-Jul  5 03:50:18 griffin.tea-cats.co.uk snerge-bot[4776]: [snerge.server:INFO] 127.0.0.1 [05/Jul/2022:03:50:18 +0000] "GET / HTTP/1.1" 307 611 "http://176.58.125.84:80/" "Expanse, a Palo Alto Networks company, searches across the global IPv4 space multiple times per day to identify customers&#39; presences on the Internet. If you would like to be excluded from our scans, please send IP addresses/domains to: scaninfo@paloaltonetworks.com"
-Jul  5 21:48:38 griffin.tea-cats.co.uk snerge-bot[4776]: [snerge.server:INFO] 127.0.0.1 [05/Jul/2022:21:48:38 +0000] "GET /wp-login.php HTTP/1.1" 404 178 "http://snerge.tea-cats.co.uk/wp-login.php" "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:96.0) Gecko/20100101 Firefox/96"
-Jul  8 23:58:24 griffin.tea-cats.co.uk snerge-bot[4776]: [snerge.server:INFO] 127.0.0.1 [08/Jul/2022:23:58:24 +0000] "GET /wp-login.php HTTP/1.1" 404 178 "http://snerge.tea-cats.co.uk/wp-login.php" "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:96.0) Gecko/20100101 Firefox/96"
-Jul  9 04:55:48 griffin.tea-cats.co.uk snerge-bot[4776]: [snerge.server:INFO] 127.0.0.1 [09/Jul/2022:04:55:48 +0000] "GET / HTTP/1.1" 307 611 "-" "Expanse, a Palo Alto Networks company, searches across the global IPv4 space multiple times per day to identify customers&#39; presences on the Internet. If you would like to be excluded from our scans, please send IP addresses/domains to: scaninfo@paloaltonetworks.com"
-Jul 10 06:57:25 griffin.tea-cats.co.uk snerge-bot[4776]: [snerge.server:INFO] 127.0.0.1 [10/Jul/2022:06:57:25 +0000] "GET / HTTP/1.1" 307 611 "http://176.58.125.84:80/" "Expanse, a Palo Alto Networks company, searches across the global IPv4 space multiple times per day to identify customers&#39; presences on the Internet. If you would like to be excluded from our scans, please send IP addresses/domains to: scaninfo@paloaltonetworks.com"
-Jul 16 12:21:39 griffin.tea-cats.co.uk snerge-bot[4776]: [snerge.server:INFO] 127.0.0.1 [16/Jul/2022:12:21:39 +0000] "GET / HTTP/1.1" 307 611 "-" "Expanse, a Palo Alto Networks company, searches across the global IPv4 space multiple times per day to identify customers&#39; presences on the Internet. If you would like to be excluded from our scans, please send IP addresses/domains to: scaninfo@paloaltonetworks.com"
-Jul 16 16:42:39 griffin.tea-cats.co.uk snerge-bot[4776]: [snerge.server:INFO] 127.0.0.1 [16/Jul/2022:16:42:39 +0000] "GET / HTTP/1.1" 307 611 "-" "Expanse, a Palo Alto Networks company, searches across the global IPv4 space multiple times per day to identify customers&#39; presences on the Internet. If you would like to be excluded from our scans, please send IP addresses/domains to: scaninfo@paloaltonetworks.com"
-Jul 16 16:59:26 griffin.tea-cats.co.uk snerge-bot[4776]: [snerge.server:INFO] 127.0.0.1 [16/Jul/2022:16:59:26 +0000] "GET /wp-login.php HTTP/1.1" 404 178 "http://snerge.tea-cats.co.uk/wp-login.php" "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:96.0) Gecko/20100101 Firefox/96"
-Mar 16 21:30:58 griffin.tea-cats.co.uk snerge-bot[30332]: [snerge.server:INFO] 127.0.0.1 [16/Mar/2022:21:30:58 +0000] "POST /webhook HTTP/1.1" 204 130 "-" "Go-http-client/1.1"
-Mar 16 21:30:58 griffin.tea-cats.co.uk snerge-bot[30332]: [snerge.server:INFO] 127.0.0.1 [16/Mar/2022:21:30:58 +0000] "POST /webhook HTTP/1.1" 204 130 "-" "Go-http-client/1.1"
-Jul 17 09:44:29 griffin.tea-cats.co.uk snerge-bot[4776]: [snerge.server:INFO] 127.0.0.1 [17/Jul/2022:09:44:29 +0000] "GET / HTTP/1.1" 307 611 "-" "Expanse, a Palo Alto Networks company, searches across the global IPv4 space multiple times per day to identify customers&#39; presences on the Internet. If you would like to be excluded from our scans, please send IP addresses/domains to: scaninfo@paloaltonetworks.com"
-Jul 17 20:24:56 griffin.tea-cats.co.uk snerge-bot[4776]: [snerge.server:INFO] 127.0.0.1 [17/Jul/2022:20:24:56 +0000] "GET /wp-login.php HTTP/1.1" 404 178 "http://snerge.tea-cats.co.uk/wp-login.php" "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:96.0) Gecko/20100101 Firefox/96"
-Mar 17 01:08:05 griffin.tea-cats.co.uk snerge-bot[30332]: [snerge.server:INFO] 127.0.0.1 [17/Mar/2022:01:08:05 +0000] "POST /webhook HTTP/1.1" 204 130 "-" "Go-http-client/1.1"
-Mar 17 01:08:05 griffin.tea-cats.co.uk snerge-bot[30332]: [snerge.server:INFO] 127.0.0.1 [17/Mar/2022:01:08:05 +0000] "POST /webhook HTTP/1.1" 204 130 "-" "Go-http-client/1.1"
-Jul 18 04:03:36 griffin.tea-cats.co.uk snerge-bot[4776]: [snerge.server:INFO] 127.0.0.1 [18/Jul/2022:04:03:36 +0000] "GET / HTTP/1.1" 307 611 "http://176.58.125.84:80/" "Expanse, a Palo Alto Networks company, searches across the global IPv4 space multiple times per day to identify customers&#39; presences on the Internet. If you would like to be excluded from our scans, please send IP addresses/domains to: scaninfo@paloaltonetworks.com"
-Jul 21 14:11:13 griffin.tea-cats.co.uk snerge-bot[4776]: [snerge.server:INFO] 127.0.0.1 [21/Jul/2022:14:11:13 +0000] "GET /wp-login.php HTTP/1.1" 404 178 "http://snerge.tea-cats.co.uk/wp-login.php" "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:96.0) Gecko/20100101 Firefox/96"
-Mar 21 00:27:29 griffin.tea-cats.co.uk snerge-bot[31575]: [snerge.server:INFO] 127.0.0.1 [21/Mar/2022:00:27:29 +0000] "POST /webhook HTTP/1.1" 204 130 "-" "Go-http-client/1.1"
-Mar 21 00:27:29 griffin.tea-cats.co.uk snerge-bot[31575]: [snerge.server:INFO] 127.0.0.1 [21/Mar/2022:00:27:29 +0000] "POST /webhook HTTP/1.1" 204 130 "-" "Go-http-client/1.1"
-Jul 22 06:46:05 griffin.tea-cats.co.uk snerge-bot[4776]: [snerge.server:INFO] 127.0.0.1 [22/Jul/2022:06:46:05 +0000] "GET / HTTP/1.1" 307 611 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/76.0.3809.71 Safari/537.36"
-Mar 22 06:48:19 griffin.tea-cats.co.uk snerge-bot[31575]: [snerge.server:INFO] 127.0.0.1 [22/Mar/2022:06:48:18 +0000] "GET / HTTP/1.1" 307 611 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/76.0.3809.71 Safari/537.36"
-Mar 23 22:50:39 griffin.tea-cats.co.uk snerge-bot[31575]: [snerge.server:INFO] 127.0.0.1 [23/Mar/2022:22:50:39 +0000] "GET /wp-login.php HTTP/1.1" 404 178 "http://snerge.tea-cats.co.uk/wp-login.php" "Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:62.0) Gecko/20100101 Firefox/62.0"
-Mar 24 14:11:16 griffin.tea-cats.co.uk snerge-bot[31575]: [snerge.server:INFO] 127.0.0.1 [24/Mar/2022:14:11:16 +0000] "GET / HTTP/1.1" 307 611 "-" "Mozilla/5.0 (compatible; CensysInspect/1.1; +https://about.censys.io/)"
-Mar 24 14:11:16 griffin.tea-cats.co.uk snerge-bot[31575]: [snerge.server:INFO] 127.0.0.1 [24/Mar/2022:14:11:16 +0000] "GET / HTTP/1.1" 307 611 "-" "Mozilla/5.0 (compatible; CensysInspect/1.1; +https://about.censys.io/)"
-Mar 24 19:25:57 griffin.tea-cats.co.uk snerge-bot[31575]: [snerge.server:INFO] 127.0.0.1 [24/Mar/2022:19:25:57 +0000] "GET / HTTP/1.1" 307 611 "-" "Mozilla/5.0 (compatible; CensysInspect/1.1; +https://about.censys.io/)"
-Mar 24 19:25:57 griffin.tea-cats.co.uk snerge-bot[31575]: [snerge.server:INFO] 127.0.0.1 [24/Mar/2022:19:25:57 +0000] "GET / HTTP/1.1" 307 611 "-" "Mozilla/5.0 (compatible; CensysInspect/1.1; +https://about.censys.io/)"
-Mar 27 11:46:14 griffin.tea-cats.co.uk snerge-bot[31575]: [snerge.server:INFO] 127.0.0.1 [27/Mar/2022:11:46:14 +0000] "GET /wp-login.php HTTP/1.1" 404 178 "http://snerge.tea-cats.co.uk/wp-login.php" "Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:62.0) Gecko/20100101 Firefox/62.0"
-Mar 16 20:32:14 griffin.tea-cats.co.uk snerge-bot[30332]: [snerge.webhook:INFO] Sending quote for reward
-Mar 16 20:47:57 griffin.tea-cats.co.uk snerge-bot[30332]: [snerge.webhook:INFO] Sending quote for reward
-Mar 16 21:08:28 griffin.tea-cats.co.uk snerge-bot[30332]: [snerge.webhook:INFO] Sending quote for reward
-Jul 21 18:40:47 griffin.tea-cats.co.uk snerge-bot[4776]: [snerge.webhook:INFO] Skipping non-Snerge reward
-Jul 21 18:40:47 griffin.tea-cats.co.uk snerge-bot[4776]: [snerge.webhook:INFO] Skipping non-Snerge reward
-Jul 21 18:40:48 griffin.tea-cats.co.uk snerge-bot[4776]: [snerge.webhook:INFO] Skipping non-Snerge reward
-Mar 16 19:59:15 griffin.tea-cats.co.uk snerge-bot[30332]: [snerge.webhook:INFO] channel.channel_points_custom_reward_redemption.add web-hook event notification
-Mar 16 20:17:14 griffin.tea-cats.co.uk snerge-bot[30332]: [snerge.webhook:INFO] channel.channel_points_custom_reward_redemption.add web-hook event notification
-Mar 16 20:32:14 griffin.tea-cats.co.uk snerge-bot[30332]: [snerge.webhook:INFO] channel.channel_points_custom_reward_redemption.add web-hook event notification
-Mar 16 16:04:29 griffin.tea-cats.co.uk snerge-bot[30332]: [snerge.webhook:INFO] channel.follow web-hook event notification
-Mar 16 16:04:29 griffin.tea-cats.co.uk snerge-bot[30332]: [snerge.webhook:INFO] channel.follow web-hook event notification
-Mar 16 16:07:22 griffin.tea-cats.co.uk snerge-bot[30332]: [snerge.webhook:INFO] channel.follow web-hook event notification
-2024-10-13T16:24:00.824752+00:00 griffin.tea-cats.co.uk snerge-bot[1694181]: [snerge.bot:INFO] Command !snerge from joallthedogs
-2024-10-13T16:24:00.824752+00:00 griffin.tea-cats.co.uk snerge-bot[1694181]: [snerge.bot:INFO] Command !snerge from joallthedogs
-2024-10-13T16:24:00.824752+00:00 griffin.tea-cats.co.uk snerge-bot[1694181]: [snerge.bot:INFO] Command !snerge from joallthedogs
-2024-10-14T07:05:01.776903+00:00 griffin.tea-cats.co.uk snerge-bot[1694181]: [snerge.oauth:INFO] Redirect created, nonce: 0x163d3500265426566d1359d
-2024-10-14T07:05:01.776903+00:00 griffin.tea-cats.co.uk snerge-bot[1694181]: [snerge.oauth:INFO] Redirect created, nonce: 0x163d3500265426566d1359d
+2026-12-04T20:36:39.336579+00:00 griffin.tea-cats.co.uk snerge-bot[3038536]: {"level": "INFO", "logger": "snerge.oauth", "message": "Redirect created, CSRF token: 0x7ca61fb1031ae80dc8370ca5"}
+2026-12-04T20:36:39.337656+00:00 griffin.tea-cats.co.uk snerge-bot[3038536]: {"level": "INFO", "logger": "snerge.oauth", "message": "Redirect created, CSRF token: 0x69f88607758edfced4d1c24c"}
+2026-12-04T20:36:39.341342+00:00 griffin.tea-cats.co.uk snerge-bot[3038536]: {"level": "INFO", "logger": "snerge.oauth", "message": "Redirect created, CSRF token: 0x3c297ba683407d6d8592b9d9"}
+2026-12-04T20:36:39.342688+00:00 griffin.tea-cats.co.uk snerge-bot[3038536]: {"level": "INFO", "logger": "snerge.oauth", "message": "Redirect created, CSRF token: 0xe96c077c5ff9b1227f0d4844"}
+2026-12-04T20:37:57.473471+00:00 griffin.tea-cats.co.uk snerge-bot[3038536]: {"level": "INFO", "logger": "snerge.bot", "message": "INCSlayer gifted 1000 to Marvoleath"}
+2026-12-04T20:45:04.948945+00:00 griffin.tea-cats.co.uk snerge-bot[3038536]: {"level": "INFO", "logger": "snerge.bot", "message": "Clearing recent chat event flag before next quote"}
+2026-12-04T20:47:41.435283+00:00 griffin.tea-cats.co.uk snerge-bot[3038536]: {"level": "INFO", "logger": "snerge.bot", "message": "INCSlayer gifted 1000 to Mangledpixel"}
+2026-12-04T20:50:05.557593+00:00 griffin.tea-cats.co.uk snerge-bot[3038536]: {"level": "INFO", "logger": "snerge.bot", "message": "Sent message 'sergeSnerge Aah! Nooooo! Snerge\u2026 why you're distracted sergeSnerge'", "status": 200, "sent": true, "reason": null}
+2026-12-04T20:50:05.557904+00:00 griffin.tea-cats.co.uk snerge-bot[3038536]: {"level": "INFO", "logger": "snerge.bot", "message": "Scheduling next automated quote in 28:2"}
+2026-12-04T20:59:38.212309+00:00 griffin.tea-cats.co.uk snerge-bot[3038536]: {"level": "INFO", "logger": "snerge.oauth", "message": "Redirect created, CSRF token: 0xcb80508b0e6d775f031a385e"}
+2026-12-04T21:13:07.560560+00:00 griffin.tea-cats.co.uk snerge-bot[3038536]: {"level": "INFO", "logger": "snerge.bot", "message": "Clearing recent chat event flag before next quote"}
+2026-12-04T21:18:07.896098+00:00 griffin.tea-cats.co.uk snerge-bot[3038536]: {"level": "INFO", "logger": "snerge.bot", "message": "Sent message 'sergeSnerge It's a world of me the deck better than me to need to a person ever gonna draft? sergeSnerge'", "status": 200, "sent": true, "reason": null}
+2026-12-04T21:18:07.896457+00:00 griffin.tea-cats.co.uk snerge-bot[3038536]: {"level": "INFO", "logger": "snerge.bot", "message": "Scheduling next automated quote in 26:6"}
+2026-12-04T21:39:13.899708+00:00 griffin.tea-cats.co.uk snerge-bot[3038536]: {"level": "INFO", "logger": "snerge.bot", "message": "Clearing recent chat event flag before next quote"}
+2026-12-04T21:44:13.902832+00:00 griffin.tea-cats.co.uk snerge-bot[3038536]: {"level": "INFO", "logger": "snerge.bot", "message": "Waiting for next chat event"}
+2026-12-05T02:56:58.128248+00:00 griffin.tea-cats.co.uk snerge-bot[3038536]: {"level": "INFO", "logger": "snerge.bot.c512", "message": "Websocket closed"}
+2026-12-05T02:56:58.138402+00:00 griffin.tea-cats.co.uk snerge-bot[3038536]: {"level": "INFO", "logger": "snerge.bot", "message": "Connection manager state change, 1 complete, 0 active"}
+2026-12-05T02:56:58.643063+00:00 griffin.tea-cats.co.uk snerge-bot[3038536]: {"level": "INFO", "logger": "snerge.bot", "message": "Sent message 'sergeSnerge Sleepy time!'", "status": 200, "sent": true, "reason": null}
+2026-12-05T02:56:58.645340+00:00 griffin.tea-cats.co.uk snerge-bot[3038536]: {"level": "INFO", "logger": "snerge.runner", "message": "Loop stop called due to main task twitch-webhook exiting"}
+2026-12-05T02:56:58.646037+00:00 griffin.tea-cats.co.uk snerge-bot[3038536]: {"level": "INFO", "logger": "snerge.runner", "message": "Task twitch-webhook is done"}
+2026-12-05T02:56:58.648631+00:00 griffin.tea-cats.co.uk snerge-bot[3038536]: {"level": "INFO", "logger": "snerge", "message": "Commencing shutdown"}
+2026-12-05T02:56:58.660320+00:00 griffin.tea-cats.co.uk snerge-bot[3038536]: {"level": "INFO", "logger": "snerge", "message": "Complete shutdown of main runner loop"}
+2026-12-05T02:56:58.664451+00:00 griffin.tea-cats.co.uk snerge-bot[3038536]: {"level": "INFO", "logger": "snerge", "message": "Complete shutdown of HTTP daemon"}
+2026-12-05T02:56:58.670712+00:00 griffin.tea-cats.co.uk snerge-bot[3038536]: {"level": "INFO", "logger": "snerge", "message": "Complete shutdown of HTTP client"}
+2026-12-05T02:57:02.631391+00:00 griffin.tea-cats.co.uk snerge-bot[3352609]: {"level": "INFO", "logger": "snerge", "message": "Configuring async runner"}
+2026-12-05T02:57:02.635442+00:00 griffin.tea-cats.co.uk snerge-bot[3352609]: {"level": "INFO", "logger": "snerge", "message": "Loading configuration"}
+2026-12-05T02:57:02.637319+00:00 griffin.tea-cats.co.uk snerge-bot[3352609]: {"level": "INFO", "logger": "snerge", "message": "Running start up processes"}
+2026-12-05T02:57:02.638176+00:00 griffin.tea-cats.co.uk snerge-bot[3352609]: {"level": "INFO", "logger": "snerge", "message": "Loading quotes from Sergisms"}
+2026-12-05T02:57:02.640449+00:00 griffin.tea-cats.co.uk snerge-bot[3352609]: {"level": "INFO", "logger": "snerge.server", "message": "HTTP server started at http://127.0.0.2:8888"}
+2026-12-05T02:57:02.641251+00:00 griffin.tea-cats.co.uk snerge-bot[3352609]: {"level": "INFO", "logger": "snerge.runner", "message": "Task setup-httpd is done"}
+2026-12-05T02:57:02.659968+00:00 griffin.tea-cats.co.uk snerge-bot[3352609]: {"level": "INFO", "logger": "snerge", "message": "Added 34 Sergisms"}
+2026-12-05T02:57:02.660083+00:00 griffin.tea-cats.co.uk snerge-bot[3352609]: {"level": "INFO", "logger": "snerge", "message": "Loading quotes from Uno-db"}
+2026-12-05T02:57:03.650505+00:00 griffin.tea-cats.co.uk snerge-bot[3352609]: {"level": "INFO", "logger": "snerge.runner", "message": "Task token-refresh is done"}
+2026-12-05T02:57:04.866491+00:00 griffin.tea-cats.co.uk snerge-bot[3352609]: {"level": "INFO", "logger": "snerge", "message": "Added 2567 Uno quotes"}
+2026-12-05T02:57:04.867267+00:00 griffin.tea-cats.co.uk snerge-bot[3352609]: {"level": "INFO", "logger": "snerge", "message": "Loading quotes from LRR"}
+2026-12-05T02:57:05.309198+00:00 griffin.tea-cats.co.uk snerge-bot[3352609]: {"level": "INFO", "logger": "snerge", "message": "Added 347 LRR quotes"}
+2026-12-05T02:57:05.310232+00:00 griffin.tea-cats.co.uk snerge-bot[3352609]: {"level": "INFO", "logger": "snerge", "message": "Running main processes"}
+2026-12-04T19:25:24.775526+00:00 griffin.tea-cats.co.uk snerge-bot[3038536]: {"level": "INFO", "logger": "snerge.bot", "message": "Scheduling next automated quote in 32:32"}
+2026-12-04T19:36:49.942766+00:00 griffin.tea-cats.co.uk snerge-bot[3038536]: {"level": "INFO", "logger": "snerge.bot", "message": "TinoDidriksen resubscribed as tier 2000 for 36 months (70 months total)"}
+2026-12-04T19:39:22.948753+00:00 griffin.tea-cats.co.uk snerge-bot[3038536]: {"level": "INFO", "logger": "snerge.bot", "message": "Reward redeemed by ZER0_TW0", "broadcaster_user_id": "73022083", "broadcaster_user_login": "sergeyager", "broadcaster_user_name": "SergeYager", "id": "921e5d74-b065-47a5-9e21-4c07deb9007e", "user_id": "62308837", "user_login": "zer0_tw0", "user_name": "ZER0_TW0", "user_input": "", "status": "fulfilled", "redeemed_at": "2026-12-04T19:38:38.382315894Z", "reward": {"id": "03979e28-d8c5-4985-8a32-fc27da71b3c1", "title": "Summon Snerge", "prompt": "", "cost": 2500}}
+2026-12-04T19:39:23.392652+00:00 griffin.tea-cats.co.uk snerge-bot[3038536]: {"level": "INFO", "logger": "snerge.bot", "message": "Sent message 'ZER0_TW0 sergeSnerge Ow. Euueughuh\u2026 any big! I'm going to be a mess of scope of sense to rap. sergeSnerge'", "status": 200, "sent": true, "reason": null}
+2026-12-04T19:52:56.785399+00:00 griffin.tea-cats.co.uk snerge-bot[3038536]: {"level": "INFO", "logger": "snerge.bot", "message": "Clearing recent chat event flag before next quote"}
+Dec 05 20:59:27 griffin.tea-cats.co.uk snerge-bot[3377257]: {"level": "INFO", "logger": "snerge", "message": "Added 34 Sergisms"}
+Dec 05 20:59:27 griffin.tea-cats.co.uk snerge-bot[3377257]: {"level": "INFO", "logger": "snerge", "message": "Configuring async runner"}
+Dec 05 20:59:27 griffin.tea-cats.co.uk snerge-bot[3377257]: {"level": "INFO", "logger": "snerge", "message": "Loading configuration"}
+Dec 05 20:59:27 griffin.tea-cats.co.uk snerge-bot[3377257]: {"level": "INFO", "logger": "snerge", "message": "Loading quotes from Sergisms"}
+Dec 05 20:59:27 griffin.tea-cats.co.uk snerge-bot[3377257]: {"level": "INFO", "logger": "snerge", "message": "Loading quotes from Uno-db"}
+Dec 05 20:59:27 griffin.tea-cats.co.uk snerge-bot[3377257]: {"level": "INFO", "logger": "snerge", "message": "Running start up processes"}
+Dec 05 20:59:27 griffin.tea-cats.co.uk snerge-bot[3377257]: {"level": "INFO", "logger": "snerge.runner", "message": "Task setup-httpd is done"}
+Dec 05 20:59:27 griffin.tea-cats.co.uk snerge-bot[3377257]: {"level": "INFO", "logger": "snerge.server", "message": "HTTP server started at http://127.0.0.2:8888"}
+Dec 05 20:59:28 griffin.tea-cats.co.uk snerge-bot[3377257]: {"level": "INFO", "logger": "snerge.runner", "message": "Task token-refresh is done"}
+Dec 05 20:59:29 griffin.tea-cats.co.uk snerge-bot[3377257]: {"level": "INFO", "logger": "snerge", "message": "Added 2567 Uno quotes"}
+Dec 05 20:59:29 griffin.tea-cats.co.uk snerge-bot[3377257]: {"level": "INFO", "logger": "snerge", "message": "Loading quotes from LRR"}
+Dec 05 20:59:30 griffin.tea-cats.co.uk snerge-bot[3377257]: {"level": "INFO", "logger": "snerge.bot.1d34", "message": "Connecting to websocket endpoint"}
+Dec 05 20:59:30 griffin.tea-cats.co.uk snerge-bot[3377257]: {"level": "INFO", "logger": "snerge.bot.1d34", "message": "Creating new connection handler 1d34"}
+Dec 05 20:59:30 griffin.tea-cats.co.uk snerge-bot[3377257]: {"level": "INFO", "logger": "snerge.bot.1d34", "message": "Registering subscriptions"}
+Dec 05 20:59:30 griffin.tea-cats.co.uk snerge-bot[3377257]: {"level": "INFO", "logger": "snerge.bot.1d34", "message": "Session ID: AgoQaCdFKLReRvSWXVtKQytUJRIGY2VsbC1h"}
+Dec 05 20:59:30 griffin.tea-cats.co.uk snerge-bot[3377257]: {"level": "INFO", "logger": "snerge.bot.1d34", "message": "Subscription result 202 for channel.chat.message"}
+Dec 05 20:59:30 griffin.tea-cats.co.uk snerge-bot[3377257]: {"level": "INFO", "logger": "snerge.bot", "message": "Waiting for next chat event"}
+Dec 05 20:59:30 griffin.tea-cats.co.uk snerge-bot[3377257]: {"level": "INFO", "logger": "snerge", "message": "Added 347 LRR quotes"}
+Dec 05 20:59:30 griffin.tea-cats.co.uk snerge-bot[3377257]: {"level": "INFO", "logger": "snerge", "message": "Running main processes"}
+Dec 05 20:59:31 griffin.tea-cats.co.uk snerge-bot[3377257]: {"level": "INFO", "logger": "snerge.bot.1d34", "message": "Subscription result 202 for channel.bits.use"}
+Dec 05 20:59:31 griffin.tea-cats.co.uk snerge-bot[3377257]: {"level": "INFO", "logger": "snerge.bot.1d34", "message": "Subscription result 202 for channel.channel_points_custom_reward_redemption.add"}
+Dec 05 20:59:31 griffin.tea-cats.co.uk snerge-bot[3377257]: {"level": "INFO", "logger": "snerge.bot.1d34", "message": "Subscription result 202 for channel.chat.message_delete"}
+Dec 05 20:59:31 griffin.tea-cats.co.uk snerge-bot[3377257]: {"level": "INFO", "logger": "snerge.bot.1d34", "message": "Subscription result 202 for channel.chat.notification"}
+Dec 05 20:59:31 griffin.tea-cats.co.uk snerge-bot[3377257]: {"level": "INFO", "logger": "snerge.bot.1d34", "message": "Subscription result 202 for channel.update"}
+Dec 05 20:59:32 griffin.tea-cats.co.uk snerge-bot[3377257]: {"level": "INFO", "logger": "snerge.bot", "message": "Sent message 'Never fear, Snerge is here!'", "status": 200, "sent": true, "reason": null}
+Dec 05 20:59:54 griffin.tea-cats.co.uk snerge-bot[3377257]: {"level": "INFO", "logger": "snerge.bot", "message": "Scheduling next automated quote in 27:18"}
+Dec 05 20:59:54 griffin.tea-cats.co.uk snerge-bot[3377257]: {"level": "INFO", "logger": "snerge.bot", "message": "Sent message 'sergeSnerge As\u2026 and protect my god it hasn't been weird box. Sir, pandas are standing in a tree. It greed. sergeSnerge'", "status": 200, "sent": true, "reason": null}
+Dec 05 20:59:54 griffin.tea-cats.co.uk snerge-bot[3377257]: {"level": "INFO", "logger": "snerge.bot", "message": "Sent message 'sergeSnerge Math, and all of another, tunn\u2013gah diorite! sergeSnerge'", "status": 200, "sent": true, "reason": null}
+Dec 05 21:22:12 griffin.tea-cats.co.uk snerge-bot[3377257]: {"level": "INFO", "logger": "snerge.bot", "message": "Clearing recent chat event flag before next quote"}
+Dec 05 21:27:12 griffin.tea-cats.co.uk snerge-bot[3377257]: {"level": "INFO", "logger": "snerge.bot", "message": "Scheduling next automated quote in 27:37"}
 Dec 17 08:55:18 clive.tea-cats.co.uk sshd[745]: Maxstartups logging rate-limited: additional 30 connections dropped
 Dec 18 12:14:05 ibis.tea-cats.co.uk sshd[420]: drop connection #1 from [171.231.188.70]:43316 on [109.74.193.188]:22 penalty: exceeded LoginGraceTime
 Dec 18 08:10:27 ibis.tea-cats.co.uk sshd[420]: drop connection #10 from [54.39.129.230]:28198 on [109.74.193.188]:22 Maxstartups
@@ -951,6 +954,12 @@ Dec 17 08:55:19 clive.tea-cats.co.uk sshd[745]: drop connection #25 from [54.39.
 2025-11-01T00:00:00.000000+00:00 kestrel.tea-cats.co.uk sshd-session[12345]: pam_unix(sshd:session): session opened for user benedict(uid=1000) by benedict(uid=0)
 2025-11-01T00:00:00.000000+00:00 kestrel.tea-cats.co.uk sshd-session[12345]: syslogin_perform_logout: logout() returned an error
 2025-11-01T00:00:00.000000+00:00 kestrel.tea-cats.co.uk sshd-session[12345]: syslogin_perform_logout: logout() returned an error
+2026-12-01T17:48:20.603048+00:00 lyrebird.tea-cats.co.uk sshd-session[2963530]: ssh_dispatch_run_fatal: Connection from 207.154.212.47 port 54542: incorrect signature [preauth]
+2026-11-29T13:28:28.480017+00:00 kestrel.tea-cats.co.uk sshd-session[2971049]: ssh_dispatch_run_fatal: Connection from 146.190.103.103 port 34652: incorrect signature [preauth]
+2026-12-04T17:31:47.994249+00:00 lyrebird.tea-cats.co.uk sshd-session[3053835]: padding error: need 436 block 8 mod 4 [preauth]
+2026-12-01T13:17:31.602281+00:00 kestrel.tea-cats.co.uk sshd-session[3164486]: ssh_dispatch_run_fatal: Connection from 157.230.19.140 port 50190: incorrect signature [preauth]
+2026-11-29T15:12:54.658051+00:00 griffin.tea-cats.co.uk sshd-session[3181548]: ssh_dispatch_run_fatal: Connection from 167.99.181.249 port 43540: incorrect signature [preauth]
+2026-12-01T17:35:38.244841+00:00 kestrel.tea-cats.co.uk sshd-session[3182167]: padding error: need 436 block 8 mod 4 [preauth]
 Aug 07 18:48:14 ibis.tea-cats.co.uk systemd[1623]: Activating special unit exit.target...
 Aug 07 19:05:00 ibis.tea-cats.co.uk systemd[12940]: Activating special unit exit.target...
 Oct 13 12:19:10 clive.tea-cats.co.uk systemd[215974]: Activating special unit exit.target...
@@ -1013,6 +1022,10 @@ Nov 22 06:47:45 clive.tea-cats.co.uk systemd[1]: apt-daily-upgrade.service: Deac
 Nov 23 06:19:57 clive.tea-cats.co.uk systemd[1]: apt-daily-upgrade.service: Deactivated successfully.
 Nov 22 22:46:35 clive.tea-cats.co.uk systemd[1]: apt-daily.service: Deactivated successfully.
 Nov 23 09:01:52 clive.tea-cats.co.uk systemd[1]: apt-daily.service: Deactivated successfully.
+2026-08-23T04:51:54.003959+00:00 lyrebird.tea-cats.co.uk systemd[1]: apt-daily.service: Consumed 1.944s CPU time, 147.8M memory peak, 8.4M memory swap peak.
+2026-12-05T00:16:07.429137+00:00 lyrebird.tea-cats.co.uk systemd[1]: apt-daily.service: Consumed 2.328s CPU time, 152.9M memory peak, 7.1M memory swap peak.
+Nov 29 03:24:21 lyrebird.tea-cats.co.uk systemd[1]: apt-daily.service: Consumed 1.855s CPU time, 150.4M memory peak, 6.6M memory swap peak.
+Dec 02 03:41:40 lyrebird.tea-cats.co.uk systemd[1]: apt-daily.service: Consumed 1.860s CPU time, 160.9M memory peak, 6.4M memory swap peak.
 Jul  4 23:37:00 ibis.tea-cats.co.uk systemd[1]: certbot.service: Succeeded.
 Jul  6 02:38:53 ibis.tea-cats.co.uk systemd[1]: certbot.service: Succeeded.
 Jul 17 05:29:36 ibis.tea-cats.co.uk systemd[1]: certbot.service: Succeeded.
